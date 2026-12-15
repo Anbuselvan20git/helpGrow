@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+server/.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Next.js
+client/.next/
+client/out/
+client/build/
+
+# Environment
+.env
+.env.*
+!**/.env.example
+
+# Test / Cache
+.pytest_cache/
+**/.pytest_cache/
+
+# Local databases / uploads
+*.db
+*.sqlite
+server/uploads/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
